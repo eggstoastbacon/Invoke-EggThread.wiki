@@ -21,8 +21,12 @@ Import-Module PSParallel -Force
 `#Inform the user that the job is done and display elapsed time.  `
 `Write-Host ("All jobs are done. Time elapsed: " + $jobTimer.elapsed)`
 
-Results:
-#32 Workers, All jobs are done. Time elapsed: 00:00:58.5369463
-|||||||||||
-#16 Workers, All jobs are done. Time elapsed: 00:00:57.1188956
-|||||||||||
+**Results (Lower is better, each bar represents 2 seconds.):**
+
+> #32 Workers, Time elapsed: 00:00:58.5369463
+
+> |||||||||||||||||||||||||||||
+
+> #16 Workers, Time elapsed: 00:00:57.1188956
+
+> ||||||||||||||||||||||||||||
