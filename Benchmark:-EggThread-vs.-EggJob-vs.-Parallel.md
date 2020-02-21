@@ -131,13 +131,13 @@ Import-Module PSParallel -Force
 
 **Results (Lower is better, each bar represents 2 seconds.):**
 
-> #8 Jobs, Time elapsed: 00:01:12.5607918
+> #8 Jobs, Time elapsed: 00:00:12.6684749
 
-> ||||||||||||||||||||||||||||||||||||
+> |||||
 
-> #4 Jobs, Time elapsed: 00:01:02.8271033
+> #4 Jobs, Time elapsed: 00:00:08.0740029
 
-> ||||||||||||||||||||||||||||||||
+> ||||
 
 **Test Code: 2,000 File Writes (Random Numbers)**
 
