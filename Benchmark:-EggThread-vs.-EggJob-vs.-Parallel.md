@@ -165,6 +165,40 @@ Import-Module PSParallel -Force
 
 > ||||||||||||||||||||||||||||||||
 
+# Invoke-EggThread
+
+> 8 and 4 jobs, with 8 and 4 threads.
+
+**Test Code: Create 5,000 Files:**
+
+`Import-Module Invoke-EggThread -Force`
+
+`Remove-Item c:\temp\* -force`
+`$items = (1..5000)`
+
+`$scriptblock = {`
+`$random = get-random`
+`out-file ("c:\temp\" + $random + "_ThreadJob" + ".txt") -append`
+`}`
+
+`Invoke-EggThread -jobs 8 -int_records $items -scriptBlock $scriptblock -throttle 8`
+
+**Results (Lower is better, each bar represents 2 seconds.):**
+
+> #8 Jobs, Time elapsed: 00:00:30.4060871
+
+> |||||||||||||||
+
+> #4 Jobs, Time elapsed: 00:00:27.1533659
+
+> |||||||||||||
+
+
+
+
+
+
+
 
 
 
