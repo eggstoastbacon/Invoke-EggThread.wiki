@@ -1,11 +1,11 @@
 # Invoke-Parallel
 * Tested 32(max) and 16 workers.
 
-**Test Code:**
+**Test Code: Create 5000 Files:**
 
 Import-Module PSParallel -Force
 
-`$items = (1..10000)`
+`$items = (1..5000)`
 
 `Remove-Item c:\temp\* -force`
 `$scriptblock = {`
