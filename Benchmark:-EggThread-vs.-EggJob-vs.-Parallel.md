@@ -193,26 +193,51 @@ Import-Module PSParallel -Force
 
 > |||||||||||||
 
+**Test Code: Create 10,000 Files:**
 
+`Import-Module Invoke-EggThread -Force`
 
+`Remove-Item c:\temp\* -force`
+`$items = (1..10000)`
 
+`$scriptblock = {`
+`$random = get-random`
+`out-file ("c:\temp\" + $random + "_ThreadJob" + ".txt") -append`
+`}`
 
+`Invoke-EggThread -jobs 8 -int_records $items -scriptBlock $scriptblock -throttle 8`
 
+**Results (Lower is better, each bar represents 2 seconds.):**
 
+> #8 Jobs, Time elapsed: 00:00:50.9325940
 
+> |||||||||||||||||||||||||
 
+> #4 Jobs, Time elapsed: 00:00:55.0474113
 
+> |||||||||||||||||||||||||||
 
+**Test Code: 2,000 File Writes (Random Numbers)**
 
+`Import-Module Invoke-EggThread -Force`
 
+`Remove-Item c:\temp\* -force`
+`$items = (1..2000)`
 
+`$scriptblock = {`
+`$random = get-random`
+`$random | out-file ("c:\temp\" + $x + "_ThreadJob" + ".txt") -append`
+`}`
 
+`Invoke-EggThread -jobs 8 -int_records $items -scriptBlock $scriptblock -throttle 18`
 
+**Results (Lower is better, each bar represents 2 seconds.):**
 
+> #8 Jobs, Time elapsed: 00:00:09.9332187
 
+> ||||
 
+> #4 Jobs, Time elapsed: 00:00:09.1440211
 
-
-
-
+> ||||
 
