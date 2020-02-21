@@ -2,11 +2,11 @@
 
 > 32(max) and 16 workers.
 
-**Test Code: Create 5,000 Files:**
+**Test Code: Create 20,000 Files:**
 
 Import-Module PSParallel -Force
 
-`$items = (1..5000)`
+`$items = (1..20000)`
 
 `Remove-Item c:\temp\* -force`
 `$scriptblock = {`
@@ -23,13 +23,13 @@ Import-Module PSParallel -Force
 
 **Results (Lower is better, each bar represents 2 seconds.):**
 
-> #32 Workers, Time elapsed: 00:00:06.8693211
+> #32 Workers, Time elapsed: 00:00:28.8173630
 
-> |||
+> ||||||||||||||
 
-> #16 Workers, Time elapsed: 00:00:06.8010536
+> #16 Workers, Time elapsed: 00:00:28.9233717
 
-> |||
+> ||||||||||||||
 
 **Test Code: Create 10,000 Files:**
 
@@ -93,11 +93,11 @@ Import-Module PSParallel -Force
 
 > 8 and 4 jobs
 
-**Test Code: Create 5,000 Files:**
+**Test Code: Create 20,000 Files:**
 
 `Import-Module Invoke-EggJob -Force`
 `Remove-Item c:\temp\* -force`
-`$items = (1..5000)`
+`$items = (1..20000)`
 
 `$scriptblock = {`
 `$random = get-random`
@@ -108,13 +108,13 @@ Import-Module PSParallel -Force
 
 **Results (Lower is better, each bar represents 2 seconds.):**
 
-> #8 Jobs, Time elapsed: 00:00:07.7335637
+> #8 Jobs, Time elapsed: 00:00:16.6786964
 
-> |||
+> |||||||
 
-> #4 Jobs, Time elapsed: 00:00:07.5173910
+> #4 Jobs, Time elapsed: 00:00:19.8360802
 
-> |||
+> ||||||||||
 
 **Test Code: Create 10,000 Files:**
 
@@ -166,12 +166,12 @@ Import-Module PSParallel -Force
 
 > 8 and 4 jobs, with 8 and 4 threads.
 
-**Test Code: Create 5,000 Files:**
+**Test Code: Create 20,000 Files:**
 
 `Import-Module Invoke-EggThread -Force`
 
 `Remove-Item c:\temp\* -force`
-`$items = (1..5000)`
+`$items = (1..20000)`
 
 `$scriptblock = {`
 `$random = get-random`
@@ -182,13 +182,13 @@ Import-Module PSParallel -Force
 
 **Results (Lower is better, each bar represents 2 seconds.):**
 
-> #8 Jobs, Time elapsed: 00:00:05.7747185
+> #8 Jobs, Time elapsed: 00:00:19.8899395
 
-> ||
+> ||||||||||
 
-> #4 Jobs, Time elapsed: 00:00:05.0855779
+> #4 Jobs, Time elapsed: 00:00:20.4670044
 
-> ||
+> ||||||||||
 
 **Test Code: Create 10,000 Files:**
 
