@@ -19,7 +19,6 @@ Import-Module PSParallel -Force
 `$jobTimer = [system.diagnostics.stopwatch]::StartNew()`
 `Invoke-Parallel -InputObject $items -scriptBlock $scriptblock -throttlelimit 32`
 `$jobTimer.Stop()`
-`#Inform the user that the job is done and display elapsed time.  `
 `Write-Host ("All jobs are done. Time elapsed: " + $jobTimer.elapsed)`
 
 **Results (Lower is better, each bar represents 2 seconds.):**
@@ -49,7 +48,6 @@ Import-Module PSParallel -Force
 `$jobTimer = [system.diagnostics.stopwatch]::StartNew()`
 `Invoke-Parallel -InputObject $items -scriptBlock $scriptblock -throttlelimit 32`
 `$jobTimer.Stop()`
-`#Inform the user that the job is done and display elapsed time.  `
 `Write-Host ("All jobs are done. Time elapsed: " + $jobTimer.elapsed)`
 
 **Results (Lower is better, each bar represents 2 seconds.):**
@@ -79,8 +77,7 @@ Import-Module PSParallel -Force
 `$jobTimer = [system.diagnostics.stopwatch]::StartNew()`
 `Invoke-Parallel -InputObject $items -scriptBlock $scriptblock -throttlelimit 16`
 `$jobTimer.Stop()`
-`#Inform the user that the job is done and display elapsed time.  `
-`Write-Host ("All jobs are done. Time elapsed: " + $jobTimer.elapsed) -ForegroundColor Cyan`
+`Write-Host ("All jobs are done. Time elapsed: " + $jobTimer.elapsed)
 
 **Results (Lower is better, each bar represents 2 seconds.):**
 
