@@ -52,13 +52,13 @@ Import-Module PSParallel -Force
 
 **Results (Lower is better, each bar represents 2 seconds.):**
 
-> #32 Workers, Time elapsed: 00:02:02.7450608
+> #32 Workers, Time elapsed: 00:00:14.2474217
 
-> |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+> |||||||
 
-> #16 Workers, Time elapsed: 00:02:04.9555222
+> #16 Workers, Time elapsed: 00:00:14.1465706
 
-> ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+> |||||||
 
 **Test Code: 2,000 File Writes (Random Numbers)**
 
