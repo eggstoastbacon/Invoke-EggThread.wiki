@@ -23,13 +23,13 @@ Import-Module PSParallel -Force
 
 **Results (Lower is better, each bar represents 2 seconds.):**
 
-> #32 Workers, Time elapsed: 00:00:58.5369463
+> #32 Workers, Time elapsed: 00:00:06.8693211
 
-> |||||||||||||||||||||||||||||
+> |||
 
-> #16 Workers, Time elapsed: 00:00:57.1188956
+> #16 Workers, Time elapsed: 00:00:06.8010536
 
-> ||||||||||||||||||||||||||||
+> |||
 
 **Test Code: Create 10,000 Files:**
 
@@ -182,13 +182,13 @@ Import-Module PSParallel -Force
 
 **Results (Lower is better, each bar represents 2 seconds.):**
 
-> #8 Jobs, Time elapsed: 00:00:30.4060871
+> #8 Jobs, Time elapsed: 00:00:05.7747185
 
-> |||||||||||||||
+> ||
 
-> #4 Jobs, Time elapsed: 00:00:27.1533659
+> #4 Jobs, Time elapsed: 00:00:05.0855779
 
-> |||||||||||||
+> ||
 
 **Test Code: Create 10,000 Files:**
 
