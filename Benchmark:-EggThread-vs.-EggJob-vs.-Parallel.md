@@ -156,11 +156,11 @@ Import-Module PSParallel -Force
 
 > #8 Jobs, Time elapsed: 00:00:11.1699200
 
-> ||||||||||||||||||||||||||||||||||||
+> |||||
 
 > #4 Jobs, Time elapsed: 00:00:09.8126636
 
-> ||||||||||||||||||||||||||||||||
+> |||||
 
 # Invoke-EggThread
 
